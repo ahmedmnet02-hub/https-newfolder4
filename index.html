@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>طلب الطعام المدرسي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🍽️ طلب الطعام من المقصف</h1>
+
+    <input type="text" id="studentName" placeholder="اكتب اسمك هنا">
+    <input type="text" id="studentClass" placeholder="اكتب الصف / الفصل">
+    <input type="text" id="studentNumber" placeholder="اكتب رقمك المدرسي">
+
+    <div class="food-options">
+      <button onclick="selectFood('بيتزا')">🍕 بيتزا</button>
+      <button onclick="selectFood('ساندويتش')">🥪 ساندويتش</button>
+      <button onclick="selectFood('عصير')">🧃 عصير</button>
+      <button onclick="selectFood('تفاح')">🍎 تفاح</button>
+      <button onclick="selectFood('بسكويت')">🍪 بسكويت</button>
+    </div>
+
+    <input type="time" id="pickupTime">
+
+    <button class="send-btn" onclick="sendOrder()">📤 إرسال الطلب</button>
+
+    <div class="result" id="resultText"></div>
+
+    <p class="by-text">By: Adam Ahmed</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
